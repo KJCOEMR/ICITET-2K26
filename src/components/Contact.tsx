@@ -6,7 +6,7 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      details: 'nikitakulkarni.kjcoemr@kjei.edu.in',
+      details: 'icitet2k26.kjcoemr@kjei.edu.in',
       link: 'mailto:nikitakulkarni.kjcoemr@kjei.edu.in'
     },
     {
@@ -20,13 +20,8 @@ const Contact = () => {
       title: 'Address',
       details: 'KJ College of Engineering & Management Research, Pune, Maharashtra, India',
       link: '#'
-    },
-    {
-      icon: Clock,
-      title: 'Office Hours',
-      details: 'Monday - Friday: 9:00 AM - 6:00 PM IST',
-      link: '#'
     }
+    
   ];
 
   const departments = [

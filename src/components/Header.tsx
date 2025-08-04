@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Menu, X, Calendar, MapPin } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -46,16 +46,7 @@ const Header = () => {
           </nav>
 
           {/* Quick Info - Desktop */}
-          <div className="hidden md:flex items-center space-x-4 text-sm text-gray-600">
-            <div className="flex items-center space-x-1">
-              <Calendar className="w-4 h-4" />
-              <span>17-19 June 2K26</span>
-            </div>
-            <div className="flex items-center space-x-1">
-              <MapPin className="w-4 h-4" />
-              <span>Pune, India</span>
-            </div>
-          </div>
+         
 
           {/* Mobile Menu Button */}
           <button

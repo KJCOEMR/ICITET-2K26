@@ -18,9 +18,9 @@ const About = () => {
           <h2 className="text-4xl font-bold text-gray-900 mb-6">About ICITET-2K26</h2>
           <div className="w-24 h-1 bg-blue-600 mx-auto mb-8"></div>
           <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
-            The 4th International Conference on Innovative Trends in Engineering and Technology (ICITET-2K26) 
-            brings together researchers, academicians, and industry professionals to explore cutting-edge 
-            developments in engineering and technology. Our focus spans across artificial intelligence, 
+            The 4th International Conference on Innovative Trends in Engineering and Technology (ICITET-2K26)
+            brings together researchers, academicians, and industry professionals to explore cutting-edge
+            developments in engineering and technology. Our focus spans across artificial intelligence,
             IoT, robotics, sustainable systems, and emerging technologies that shape our future.
           </p>
         </div>
@@ -43,7 +43,7 @@ const About = () => {
         <div className="mt-16 bg-white rounded-2xl p-8 shadow-lg">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Conference Highlights</h3>
+              <h3 className="text-2xl font-bold text-gray-900 mb-6">Conferencess Highlights</h3>
               <ul className="space-y-4">
                 <li className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-blue-600 rounded-full mt-2"></div>
@@ -73,7 +73,7 @@ const About = () => {
                 KJ College of Engineering & Management Research, Pune
               </p>
               <p className="text-sm text-blue-200">
-                A premier institution committed to excellence in engineering education and research, 
+                A premier institution committed to excellence in engineering education and research,
                 fostering innovation and technological advancement.
               </p>
             </div>

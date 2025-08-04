@@ -10,7 +10,7 @@ const Committee = () => {
         name: 'Dr. Suhas Khot',
         designation: 'Conference Convener',
         institution: 'KJCOEMR, Pune',
-     
+
       }
     ],
     tpc: [
@@ -18,25 +18,25 @@ const Committee = () => {
         name: 'Dr. Nikita Kulkarni',
         designation: 'Technical Program Chair',
         institution: 'KJCOEMR, Pune',
-       
+
       },
       {
         name: 'Dr. Shankar Amalraj',
         designation: 'Technical Program Chair',
         institution: 'KJCOEMR, Pune',
-       
+
       },
-       {
+      {
         name: 'Dr. Pramod Chavan',
         designation: 'Technical Program Chair',
         institution: 'KJCOEMR, Pune',
-   
+
       },
-       {
+      {
         name: 'Prof. Rahimraja G. Shaikh',
         designation: 'Technical Program Chair',
         institution: 'KJCOEMR, Pune',
-      
+
       }
     ],
     technical: [
@@ -45,7 +45,7 @@ const Committee = () => {
         designation: 'Technical Program Committee',
         institution: 'KJCOEMR, Pune',
       },
-     {
+      {
         name: 'Dr. Atul Pujari',
         designation: 'Technical Program Committee',
         institution: 'KJCOEMR, Pune',
@@ -149,11 +149,10 @@ const Committee = () => {
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
-                className={`flex items-center space-x-2 px-6 py-3 mx-2 mb-4 rounded-lg font-semibold transition-colors duration-200 ${
-                  activeTab === tab.id
-                    ? 'bg-blue-600 text-white'
-                    : 'bg-white text-gray-700 hover:bg-blue-50'
-                }`}
+                className={`flex items-center space-x-2 px-6 py-3 mx-2 mb-4 rounded-lg font-semibold transition-colors duration-200 ${activeTab === tab.id
+                  ? 'bg-blue-600 text-white'
+                  : 'bg-white text-gray-700 hover:bg-blue-50'
+                  }`}
               >
                 <IconComponent className="w-5 h-5" />
                 <span>{tab.name}</span>
@@ -189,52 +188,52 @@ const Committee = () => {
             Our advisory board comprises eminent researchers and industry leaders who provide strategic guidance
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. Parag Kalkar</p>
-    <p className="text-gray-600">Pro Vice Chancellor, Savitribai Phule Pune University</p>
-    <p className="text-xs text-blue-600">Program Committee Chair</p>
-  </div>
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. Mukul S. Sutaone</p>
-    <p className="text-gray-600">Director, IIIT Allahabad</p>
-    <p className="text-xs text-blue-600">Keynote Speaker & Session Moderator</p>
-  </div>
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. Anand Devadurai</p>
-    <p className="text-gray-600">Director, Intelligence & Computing, King Khalid University</p>
-    <p className="text-xs text-blue-600">Keynote Speaker & Session Moderator</p>
-  </div>
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. P. W. Wani</p>
-    <p className="text-gray-600">Ex Dean, College of Engineering Pune</p>
-    <p className="text-xs text-blue-600">Paper Reviewer & Panelist</p>
-  </div>
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. P. B. Mane</p>
-    <p className="text-gray-600">Principal, AISSMS, Pune</p>
-    <p className="text-xs text-blue-600">Paper Reviewer & Panelist</p>
-  </div>
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. Liangjing Yang</p>
-    <p className="text-gray-600">Professor, University of Illinois, USA</p>
-    <p className="text-xs text-blue-600">Paper Reviewer & Panelist</p>
-  </div>
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. Santosh Singh</p>
-    <p className="text-gray-600">Atlas SkillTech University, Mumbai</p>
-    <p className="text-xs text-blue-600">Technical Support Lead</p>
-  </div>
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. Petros Voulgaris</p>
-    <p className="text-gray-600">University of Nevada, USA</p>
-    <p className="text-xs text-blue-600">Technical Support Lead</p>
-  </div>
-  <div className="p-4 bg-gray-50 rounded-lg">
-    <p className="font-semibold">Dr. T. Kesavadas</p>
-    <p className="text-gray-600">University of Albany, New York, USA</p>
-    <p className="text-xs text-blue-600">Editorial Oversight of Proceedings</p>
-  </div>
-</div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. Parag Kalkar</p>
+              <p className="text-gray-600">Pro Vice Chancellor, Savitribai Phule Pune University</p>
+              <p className="text-xs text-blue-600">Program Committee Chair</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. Mukul S. Sutaone</p>
+              <p className="text-gray-600">Director, IIIT Allahabad</p>
+              <p className="text-xs text-blue-600">Keynote Speaker & Session Moderator</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. Anand Devadurai</p>
+              <p className="text-gray-600">Director, Intelligence & Computing, King Khalid University</p>
+              <p className="text-xs text-blue-600">Keynote Speaker & Session Moderator</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. P. W. Wani</p>
+              <p className="text-gray-600">Ex Dean, College of Engineering Pune</p>
+              <p className="text-xs text-blue-600">Paper Reviewer & Panelist</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. P. B. Mane</p>
+              <p className="text-gray-600">Principal, AISSMS, Pune</p>
+              <p className="text-xs text-blue-600">Paper Reviewer & Panelist</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. Liangjing Yang</p>
+              <p className="text-gray-600">Professor, University of Illinois, USA</p>
+              <p className="text-xs text-blue-600">Paper Reviewer & Panelist</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. Santosh Singh</p>
+              <p className="text-gray-600">Atlas SkillTech University, Mumbai</p>
+              <p className="text-xs text-blue-600">Technical Support Lead</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. Petros Voulgaris</p>
+              <p className="text-gray-600">University of Nevada, USA</p>
+              <p className="text-xs text-blue-600">Technical Support Lead</p>
+            </div>
+            <div className="p-4 bg-gray-50 rounded-lg">
+              <p className="font-semibold">Dr. T. Kesavadas</p>
+              <p className="text-gray-600">University of Albany, New York, USA</p>
+              <p className="text-xs text-blue-600">Editorial Oversight of Proceedings</p>
+            </div>
+          </div>
 
         </div>
       </div>
